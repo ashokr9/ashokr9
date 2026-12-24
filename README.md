@@ -1,13 +1,25 @@
 # Adam Ahmed
 
-I’m interested in applied AI and how conversational interfaces can help people work with operational data.
+I build web dashboards, conversational assistants, and Python tools. I’m interested in how applied AI can help people work with operational data.
+
+[GitHub profile and contact](https://github.com/ashokr9)
 
 ## Selected projects
 
-### [TBC AI](https://github.com/ashokr9/Adam-Ahmed)
-
-A Node.js and SQLite demo for construction operations across five fictional UAE sites. The dashboard covers attendance, staffing, payroll estimates, and Excel reporting. The conversational assistant uses local rules by default and supports an optional language model provider. The repository includes setup instructions, workflows to try, and automated tests.
+| Project | What it does | How it works | Links |
+| --- | --- | --- | --- |
+| **TBC AI** | Brings attendance, staffing, payroll estimates, and Excel reporting into one dashboard for five fictional construction sites. | JavaScript, Node.js, and SQLite. The assistant uses local rules by default and supports optional language model routing. | [Repository](https://github.com/ashokr9/Adam-Ahmed) · [Run the Windows demo](https://github.com/ashokr9/Adam-Ahmed#run-on-windows) |
+| **Study & Budget Tracker** | Categorizes study expenses and calculates a running balance. | Python, decimal currency arithmetic, JSON and CSV exports, and pytest coverage. | [Project write-up](#study--budget-tracker--cs50p-final-project) |
 
 ### Study & Budget Tracker · CS50P final project
 
-A Python prototype for categorizing study expenses and calculating a running balance. It uses decimal arithmetic for currency, exports records to JSON and CSV, and includes pytest coverage for input validation, rounding, formatting, and file exports.
+I built this prototype for Harvard’s CS50P to track expenses such as books and study materials. The built-in example records a book expense and prints the resulting balance.
+
+Separate functions handle balance calculations, currency formatting, and file exports so each can be tested independently. A next step would be an interactive command-line interface that validates amounts and categories before saving entries.
+
+## Technical foundations
+
+- **Languages and runtime** — Python, JavaScript, Node.js
+- **Data and storage** — SQLite, JSON, CSV, Excel exports
+- **Testing and version control** — pytest, Node.js test runner, Git and GitHub
+- **Coursework** — Harvard CS50P final project
