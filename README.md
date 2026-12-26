@@ -1,26 +1,30 @@
 # Adam Ahmed
 
-I build web dashboards, conversational assistants, and Python tools. I’m interested in how applied AI can help people work with operational data.
+I build tools that help people make decisions from operational data. My projects explore how a late shipment affects a purchasing plan, how a shift correction changes payroll, and how a student can track spending.
 
-[MIZAN AI repository](https://github.com/ashokr9/mizan-ai) · [TBC AI repository](https://github.com/ashokr9/Adam-Ahmed) · [CS50P demo video](https://youtu.be/myOura025JM)
+## Selected work
 
-## Selected projects
+### [FieldLedger](https://github.com/ashokr9/FieldLedger) · Construction operations
 
-| Project | What it does | How it works | Links |
-| --- | --- | --- | --- |
-| **MIZAN AI** | Compares purchasing plans under uncertain demand and supplier delays. | Python, Streamlit, demand forecasting, simulation, and constrained optimization. Uses synthetic data. | [Repository](https://github.com/ashokr9/mizan-ai) · [Research results](https://github.com/ashokr9/mizan-ai/blob/main/docs/RESEARCH_REPORT.md) |
-| **TBC AI** | Brings attendance, staffing, payroll estimates, and Excel reporting into one dashboard for five fictional construction sites. | JavaScript, Node.js, and SQLite. The assistant uses local rules by default and supports optional language model routing. | [Repository](https://github.com/ashokr9/Adam-Ahmed) · [Run the Windows demo](https://github.com/ashokr9/Adam-Ahmed#run-on-windows) |
-| **Study & Budget Tracker** | Categorizes study expenses and calculates a running balance. | Python, decimal currency arithmetic, JSON and CSV exports, and pytest coverage. | [Demo video](https://youtu.be/myOura025JM) · [Project write-up](#study--budget-tracker--cs50p-final-project) |
+Follow an attendance correction across five simulated sites. See why changing one absence to paid leave changes labour costs while the attendance rate stays the same.
+
+**JavaScript · Node.js · SQLite · Excel reporting**  
+[Explore the dashboard and walkthrough →](https://github.com/ashokr9/FieldLedger#explore-a-shift-correction)
+
+### [MIZAN AI](https://github.com/ashokr9/MIZAN-Research) · Procurement under uncertainty
+
+Compare purchasing strategies when demand and delivery times vary. The research uses synthetic scenarios to examine cost, shortages and service levels across 600 benchmark decisions.
+
+**Python · Streamlit · Forecasting · Optimization**  
+[Compare the simulated results →](https://github.com/ashokr9/MIZAN-Research#compare-three-strategies)
 
 ### Study & Budget Tracker · CS50P final project
 
-I built this prototype for Harvard’s CS50P to track expenses such as books and study materials. The built-in example records a book expense and prints the resulting balance.
+I built a Python prototype for Harvard’s CS50P that categorizes study expenses and tracks the running balance. Separate functions handle currency formatting, arithmetic and exports so each can be tested independently.
 
-Separate functions handle balance calculations, currency formatting, and file exports so each can be tested independently. A next step would be an interactive command-line interface that validates amounts and categories before saving entries.
+**Python · Decimal arithmetic · JSON · CSV · pytest**  
+[Watch the project demo →](https://youtu.be/myOura025JM)
 
-## Technical foundations
+## How I work
 
-- **Languages and runtime** — Python, JavaScript, Node.js
-- **Data and storage** — SQLite, JSON, CSV, Excel exports
-- **Testing and version control** — pytest, Node.js test runner, Git and GitHub
-- **Coursework** — Harvard CS50P final project
+I use synthetic data to demonstrate workflows without exposing private records. I check calculations against worked examples and use automated tests to explore edge cases. The project pages share design decisions and results while the application repositories stay private.
