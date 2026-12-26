@@ -2,12 +2,13 @@
 
 I build web dashboards, conversational assistants, and Python tools. I’m interested in how applied AI can help people work with operational data.
 
-[TBC AI repository](https://github.com/ashokr9/Adam-Ahmed) · [CS50P demo video](https://youtu.be/myOura025JM)
+[MIZAN AI repository](https://github.com/ashokr9/mizan-ai) · [TBC AI repository](https://github.com/ashokr9/Adam-Ahmed) · [CS50P demo video](https://youtu.be/myOura025JM)
 
 ## Selected projects
 
 | Project | What it does | How it works | Links |
 | --- | --- | --- | --- |
+| **MIZAN AI** | Compares purchasing plans under uncertain demand and supplier delays. | Python, Streamlit, demand forecasting, simulation, and constrained optimization. Uses synthetic data. | [Repository](https://github.com/ashokr9/mizan-ai) · [Research results](https://github.com/ashokr9/mizan-ai/blob/main/docs/RESEARCH_REPORT.md) |
 | **TBC AI** | Brings attendance, staffing, payroll estimates, and Excel reporting into one dashboard for five fictional construction sites. | JavaScript, Node.js, and SQLite. The assistant uses local rules by default and supports optional language model routing. | [Repository](https://github.com/ashokr9/Adam-Ahmed) · [Run the Windows demo](https://github.com/ashokr9/Adam-Ahmed#run-on-windows) |
 | **Study & Budget Tracker** | Categorizes study expenses and calculates a running balance. | Python, decimal currency arithmetic, JSON and CSV exports, and pytest coverage. | [Demo video](https://youtu.be/myOura025JM) · [Project write-up](#study--budget-tracker--cs50p-final-project) |
 
